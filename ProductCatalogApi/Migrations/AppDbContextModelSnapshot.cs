@@ -22,6 +22,7 @@ namespace ProductCatalogApi.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+<<<<<<< HEAD
             modelBuilder.Entity("ProductCatalogApi.Models.Category", b =>
                 {
                     b.Property<int>("Id")
@@ -45,6 +46,8 @@ namespace ProductCatalogApi.Migrations
                     );
                 });
 
+=======
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
             modelBuilder.Entity("ProductCatalogApi.Models.Product", b =>
                 {
                     b.Property<int>("Id")
@@ -58,8 +61,15 @@ namespace ProductCatalogApi.Migrations
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
+<<<<<<< HEAD
                     b.Property<int>("CategoryId")
                         .HasColumnType("int");
+=======
+                    b.Property<string>("Category")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
 
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
@@ -91,7 +101,11 @@ namespace ProductCatalogApi.Migrations
                         {
                             Id = 1,
                             Brand = "Apple",
+<<<<<<< HEAD
                             CategoryId = 1,
+=======
+                            Category = "Phones",
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
                             CreatedAt = new DateTime(2026, 7, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Apple smartphone",
                             IsAvailable = true,
@@ -103,7 +117,11 @@ namespace ProductCatalogApi.Migrations
                         {
                             Id = 2,
                             Brand = "Samsung",
+<<<<<<< HEAD
                             CategoryId = 1,
+=======
+                            Category = "Phones",
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
                             CreatedAt = new DateTime(2026, 7, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "Samsung flagship phone",
                             IsAvailable = true,
@@ -115,7 +133,11 @@ namespace ProductCatalogApi.Migrations
                         {
                             Id = 3,
                             Brand = "Dell",
+<<<<<<< HEAD
                             CategoryId = 2,
+=======
+                            Category = "Laptops",
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
                             CreatedAt = new DateTime(2026, 7, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Description = "High-performance laptop",
                             IsAvailable = true,

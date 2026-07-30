@@ -11,10 +11,13 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+<<<<<<< HEAD
 // register services
 builder.Services.AddScoped<ProductCatalogApi.Services.IProductService, ProductCatalogApi.Services.ProductService>();
 builder.Services.AddScoped<ProductCatalogApi.Services.ICategoryService, ProductCatalogApi.Services.CategoryService>();
 
+=======
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 

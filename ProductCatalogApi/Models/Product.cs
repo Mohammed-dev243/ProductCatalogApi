@@ -17,11 +17,16 @@ public class Product
 
     public int StockQuantity { get; set; }
 
+<<<<<<< HEAD
     // Foreign key to Category
     public int CategoryId { get; set; }
 
     // Navigation property
     public Category? Category { get; set; }
+=======
+    [MaxLength(50)]
+    public string Category { get; set; } = string.Empty;
+>>>>>>> 26fb1ebaa7fa07d6ac1e8e8436b80c253de6b25e
 
     [MaxLength(100)]
     public string Brand { get; set; } = string.Empty;

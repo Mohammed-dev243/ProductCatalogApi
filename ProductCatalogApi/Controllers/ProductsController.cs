@@ -9,6 +9,7 @@ namespace ProductCatalogApi.Controllers;
 [ApiController]
 public class ProductsController : ControllerBase
 {
+    
     private readonly AppDbContext _context;
 
     public ProductsController(AppDbContext context)
